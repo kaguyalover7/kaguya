@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaguya's Imperial Sanctuary</title>
+    <link rel="icon" type="image/png" href="https://imgur.com/jRUiL7u.png">
+    
+    <style>
+        :root {
+            --bg: #050505;
+            --card-bg: #111;
+            --accent: #ff0033;
+            --gold: #d4af37;
+            --text: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Header & Modern Nav */
+        header {
+            padding: 50px 20px;
+            text-align: center;
+            background: linear-gradient(to bottom, #200000, var(--bg));
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: 10px;
+            color: var(--gold);
+            text-transform: uppercase;
+            margin: 0;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            padding: 12px 40px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+        }
+
+        .tab-btn.active, .tab-btn:hover {
+            background: var(--gold);
+            color: black;
+            box-shadow: 0 0 15px var(--gold);
+        }
+
+        /* Content Sections */
+        .content-section {
+            display: none;
+            max-width: 1300px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .content-section.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        .lewd-text {
+            text-align: center;
+            font-style: italic;
+            font-size: 1.4rem;
+            color: var(--accent);
+            margin-bottom: 40px;
+            text-shadow: 0 0 10px rgba(255, 0, 51, 0.3);
+        }
+
+        /* Modern Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .item {
+            background: var(--card-bg);
+            border-radius: 4px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 1px solid #222;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .item:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Fullscreen Modal Player */
+        #player-modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.95);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #player-modal img {
+            max-width: 90%;
+            max-height: 90%;
+            box-shadow: 0 0 30px var(--accent);
+            border: 2px solid var(--gold);
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: white;
+            font-size: 50px;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .close-btn:hover { color: var(--accent); }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            border-top: 1px solid #222;
+            color: var(--gold);
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kaguya Shrine</h1>
+    <div class="tabs">
+        <button class="tab-btn active" onclick="openTab('foot')">Foot Focus</button>
+        <button class="tab-btn" onclick="openTab('sex')">Imperial Sex</button>
+    </div>
+</header>
+
+<div id="foot" class="content-section active">
+    <div class="lewd-text">
+        "I am an absolute slave to her royalty. I want to lick and suck Kaguya's toes and feet until they are clean, 
+        worshipping every inch of her soles after a long day of work. To be stepped on by her is my only wish."
+    </div>
+    <div class="grid">
+        <div class="item" onclick="viewImage('https://imgur.com/jRUiL7u.png')"><img src="https://imgur.com/jRUiL7u.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/07V2E0j.png')"><img src="https://imgur.com/07V2E0j.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/HEvQA0Z.png')"><img src="https://imgur.com/HEvQA0Z.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/V3GJSaS.png')"><img src="https://imgur.com/V3GJSaS.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/Povep59.png')"><img src="https://imgur.com/Povep59.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/EMs6VCB.png')"><img src="https://imgur.com/EMs6VCB.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/iAZoU8m.png')"><img src="https://imgur.com/iAZoU8m.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/59ujvQ1.png')"><img src="https://imgur.com/59ujvQ1.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/D0JqHXk.png')"><img src="https://imgur.com/D0JqHXk.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/Du2HVfh.png')"><img src="https://imgur.com/Du2HVfh.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/qWmxYXS.png')"><img src="https://imgur.com/qWmxYXS.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/QFxD2l4.png')"><img src="https://imgur.com/QFxD2l4.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/m2rnDr3.png')"><img src="https://imgur.com/m2rnDr3.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/pzF5fIj.png')"><img src="https://imgur.com/pzF5fIj.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/8TrHdZa.png')"><img src="https://imgur.com/8TrHdZa.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/WCs0NMQ.png')"><img src="https://imgur.com/WCs0NMQ.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/wiQ0SKh.png')"><img src="https://imgur.com/wiQ0SKh.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/LkxhdQo.png')"><img src="https://imgur.com/LkxhdQo.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/fAPs8IS.png')"><img src="https://imgur.com/fAPs8IS.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/P4wiET8.png')"><img src="https://imgur.com/P4wiET8.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/FW5eaJ9.png')"><img src="https://imgur.com/FW5eaJ9.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/ZI78PeY.png')"><img src="https://imgur.com/ZI78PeY.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/mmMd5F6.png')"><img src="https://imgur.com/mmMd5F6.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/6RGidTN.png')"><img src="https://imgur.com/6RGidTN.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/uZYnAzm.png')"><img src="https://imgur.com/uZYnAzm.png"></div>
+        <div class="item" onclick="viewImage('https://imgur.com/B7WzVTX.png')"><img src="https://imgur.com/B7WzVTX.png"></div>
+        <div class="item" onclick="viewImage('https://img2.gelbooru.com//samples/33/a6/sample_33a6593d707587e283646e22357ca4b3.jpg')">
+            <img src="https://img2.gelbooru.com//samples/33/a6/sample_33a6593d707587e283646e22357ca4b3.jpg">
+        </div>
+    </div>
+</div>
+
+<div id="sex" class="content-section">
+    <div class="lewd-text">
+        "Submit to the heir. Her body is a temple of sin, and I am ready to be her toy. 
+        Deeply obsessive, purely sexual, completely hers. I crave every part of Kaguya-sama."
+    </div>
+    <div class="grid">
+        <div class="item" onclick="viewImage('https://wimg.rule34.xxx//samples/3248/sample_aa49793b7773784b4dc5ca017dca3a59.jpg?16090016')"><img src="https://wimg.rule34.xxx//samples/3248/sample_aa49793b7773784b4dc5ca017dca3a59.jpg?16090016"></div>
+        <div class="item" onclick="viewImage('https://wimg.rule34.xxx//samples/1348/sample_a371132f4641c5478e40757bd9117df77ea7aac5.jpg?16080418')"><img src="https://wimg.rule34.xxx//samples/1348/sample_a371132f4641c5478e40757bd9117df77ea7aac5.jpg?16080418"></div>
+        <div class="item" onclick="viewImage('https://wimg.rule34.xxx//samples/3497/sample_546967d01262614a1617f27bbf5ba99d.jpg?16053205')"><img src="https://wimg.rule34.xxx//samples/3497/sample_546967d01262614a1617f27bbf5ba99d.jpg?16053205"></div>
+        <div class="item" onclick="viewImage('https://img2.gelbooru.com//images/98/90/9890520c1bbabc7689595479d77e9783.jpeg')"><img src="https://img2.gelbooru.com//images/98/90/9890520c1bbabc7689595479d77e9783.jpeg"></div>
+        <div class="item" onclick="viewImage('https://img2.gelbooru.com//samples/81/60/sample_8160e2bb8edb40231e0f321fb97b06a3.jpg')"><img src="https://img2.gelbooru.com//samples/81/60/sample_8160e2bb8edb40231e0f321fb97b06a3.jpg"></div>
+        <div class="item" onclick="viewImage('https://img2.gelbooru.com//samples/b8/d7/sample_b8d7eb258bff36cdc4ab67d224bcab3c.jpg')"><img src="https://img2.gelbooru.com//samples/b8/d7/sample_b8d7eb258bff36cdc4ab67d224bcab3c.jpg"></div>
+        <div class="item" onclick="viewImage('https://img2.gelbooru.com//samples/1f/8f/sample_1f8fa403cafef2b2d4a296f97f9185b8.jpg')"><img src="https://img2.gelbooru.com//samples/1f/8f/sample_1f8fa403cafef2b2d4a296f97f9185b8.jpg"></div>
+        <div class="item" onclick="viewImage('https://img2.gelbooru.com//samples/41/b4/sample_41b42225be11f168d293f0ba87e68082.jpg')"><img src="https://img2.gelbooru.com//samples/41/b4/sample_41b42225be11f168d293f0ba87e68082.jpg"></div>
+    </div>
+</div>
+
+<div id="player-modal">
+    <span class="close-btn" onclick="closePlayer()">&times;</span>
+    <img id="modal-img" src="">
+</div>
+
+<footer>
+    CREATED BY KAGUYA LOVER / KAGUYA FEET LOVER
+</footer>
+
+<script>
+    function openTab(tabName) {
+        let sections = document.getElementsByClassName("content-section");
+        let buttons = document.getElementsByClassName("tab-btn");
+        
+        for (let s of sections) s.classList.remove("active");
+        for (let b of buttons) b.classList.remove("active");
+        
+        document.getElementById(tabName).classList.add("active");
+        event.currentTarget.classList.add("active");
+    }
+
+    function viewImage(src) {
+        const modal = document.getElementById('player-modal');
+        const modalImg = document.getElementById('modal-img');
+        modal.style.display = 'flex';
+        modalImg.src = src;
+    }
+
+    function closePlayer() {
+        document.getElementById('player-modal').style.display = 'none';
+    }
+
+    // Close on click outside image
+    window.onclick = function(event) {
+        const modal = document.getElementById('player-modal');
+        if (event.target == modal) {
+            closePlayer();
+        }
+    }
+</script>
+
+</body>
+</html>
